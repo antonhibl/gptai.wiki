@@ -139,11 +139,11 @@ dagon." "deepspace." "epic.")
 here is an example of how you might use this, and it's output:
 
 #+begin_src emacs-lisp
-(advanced-storyboard "a battle between elder gods."                                                   ;; story concept
-                     "the heavens bend and break as space ripples between the clash of the old ones." ;; additional context
-                     "cthulhu and dagon."                                                             ;; characters
-                     "deepspace."                         ;; location(s)
-                     "epic."                                                                          ;; overall tone
+(advanced-storyboard "a battle between elder gods."    ;; story concept
+                     "the universe cracks."          ;; additional context
+                     "cthulhu and dagon."          ;; characters
+                     "deepspace."                ;; location(s)
+                     "epic."                   ;; overall tone
 )
 #+end_src
 
