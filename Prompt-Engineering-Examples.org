@@ -84,7 +84,9 @@ The cat looks around, relieved and happy to be safe. The Doctor and the TARDIS h
 
 /Appending multiple contextual arguments to an input query string to specially design it for a purpose./
 
-In this example, I use the same idea but extend it, appending even more contextual strings to the input prompts, allowing for even more customization and prompt engineering extensibility options. Use this as a sort of template for how you might implement this sort of prompt engineering in your own config:
+In this example, I'm building on the same idea by adding more descriptive text to the input prompts. This allows for even 
+greater customization and flexibility in creating prompts. You can use this approach as a template for implementing your 
+own customized prompts in your own configuration's:
 
 #+begin_src emacs-lisp
 (defun advanced-storyboard (story-str context-str &optional characters locations
