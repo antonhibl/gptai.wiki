@@ -130,10 +130,6 @@ Argument TONE overall tone of the story."
                                                      tone-string))
       ;; send query with gptai functionality
       (gptai-send-query prep-story-str)))
-
-(advanced-storyboard "a battle between elder gods." "the heavens bend and break
-as space ripples between the clash of the two." "cthulhu and
-dagon." "deepspace." "epic.")
 #+end_src
 
 here is an example of how you might use this, and it's output:
