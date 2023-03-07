@@ -4,7 +4,7 @@
 
 *Appending a context argument to a query to design it for some purpose*
 
-In this example, one way the user might consider extending GPTAI for writing might be by adding a modified function to their config which prompts them for a story string(or they just pass to it): and it creates a storyboard template for you(just one of many ways you could use this functionality):
+In this example, one way the user might consider extending GPTAI might be by adding a modified function to their config which prompts them for a string(or one that they just pass to it). Then it creates an enhanced prompt from a template you could design for your purposes. This specific example uses this idea to generate a storyboard from input text:
 
 ```
 (defun storyboard (story-str)
@@ -15,7 +15,7 @@ Argument STORY-STR input prompt with story description, characters, etc."
   (list (read-string "Story Description: ")))
   ;; if run interactively
   (setq storyboard-string "Storyboard the following:")
-  ;; combine input wiht context string
+  ;; combine input with context string
   (setq prep-story-str (concat storyboard-string story-str))
   ;; send the query
   (gptai-send-query prep-story-str))
