@@ -25,7 +25,7 @@ an example of using this and it's output:
 
 #+begin_src emacs-lisp
 (storyboard "a cat meets cthulhu when the tardis saves him out of nowhere.")
-#end_src
+#+end_src
 
 #+BEGIN_QUOTE
 Act 1:
