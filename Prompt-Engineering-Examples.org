@@ -112,16 +112,26 @@ Argument TONE overall tone of the story."
        (gptai-send-query prep-story-str))
        ;; else
      ;; add optional args
-     (concat char-string characters)
-     (concat location-string locations)
-     (concat tone-string tone)
+     (setq char-string (concat char-string characters))
+     (setq location-string (concat location-string locations))
+     (setq tone-string (concat tone-string tone))
       (setq storxt-str (concat context-string context-str))
       ;; combine all strings
-      (setq prep-story-str (concat storyboard-string story-str storxt-str
-                                                     char-string location-string
+      (setq prep-story-str (concat "Write the following storyboard, be detailed
+                                                            and use story-teller
+                                                            prose: "
+                                                            storyboard-string
+                                                            story-str
+                                                            storxt-str
+                                                            char-string
+                                                            location-string
                                                      tone-string))
       ;; send query with gptai functionality
       (gptai-send-query prep-story-str)))
+
+(advanced-storyboard "a battle between elder gods." "the heavens bend and break
+as space ripples between the clash of the two." "cthulhu and
+dagon." "deepspace." "epic.")
 #+end_src
 
 here is an example of how you might use this, and it's output:
@@ -133,94 +143,26 @@ dagon." "deepspace asteroid field between imploding celestials." "epic.")
 #+end_src
 
 #+BEGIN_QUOTE
-Characters:
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-- Elder God 1
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-- Elder God 2
+The heavens tremble and shake in fear as the two elder gods, Cthulhu and Dagon, clash in the depths of space. The stars flicker and the galaxies bend and break around them as they battle with a ferocity rarely seen in the universe. 
 
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-Locations:
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-- A realm between the heavens and the otherworld, made up of swirling clouds and chaotic energy 
+Cthulhu, the monstrous horror from beyond time and space, charges forward with an ancient and powerful rage, unleashing its eldritch powers and sending shockwaves through the cosmos. Dagon retaliates, his tentacles slashing through the vacuum of space as he attempts to overpower Cthulhu. 
 
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-Tone: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-- Fearful anticipation, as the two Elder Gods clash with unfathomable power 
+Their battle rages on, neither willing to yield. Lightning crackles and shockwaves ripple through the universe as they fight, the force of their clash reverberating through the cosmos. The stars dim and the galaxies quiver as the two elder gods battle for supremacy. 
 
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-Scene 1: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-We open to a wide shot of the realm between the heavens and the otherworld. All is still, the clouds and energy swirling in a peaceful dance. 
+The two gods clash and fight, their power and rage rising until it seems that the universe itself will be torn apart by their battle. But in the end, it is Dagon who emerges victorious, his tentacles ensnaring and overpowering Cthulhu, sending him plummeting back into the depths of space. 
 
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-Scene 2:
+The heavens slowly calm, the stars and galaxies returning to their normal state. But the universe will never forget the epic battle of the two elder gods, Cthulhu and Dagon.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-The peace is broken by a loud rumble, and the screen zooms in on Elder God 1, a figure of tremendous power, descending from the heavens. 
-
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-Scene 3: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-Elder God 2 appears, an equally powerful figure, rising from the depths of the unknown. The two face off, their respective forces gathering around them. 
-
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-Scene 4: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-The two Elder Gods clash, their powers colliding and creating ripples in space. The heavens bend and break as their might is unleashed. 
-
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-Scene 5: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-The battle continues, the two Elder Gods matching each other blow for blow. The energy of their clashes create aetheric storms that spread across the realm. 
-
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-Scene 6: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-The two continue to fight, their powers intensifying as the battle moves on. In the end, one of them prevails, the other retreating into the unknown. 
-
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-Scene 7: 
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-The victorious Elder God stands tall, surveying the realm they have just conquered. The chaos of the battle fades, and the realm returns to its peaceful state.
 #+END_QUOTE
