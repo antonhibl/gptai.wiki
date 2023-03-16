@@ -50,7 +50,7 @@ functions.
 
 Here's a step-by-step guide on adding new tests with ERT:
 
-1. Creating a test function
+1) Creating a test function
 
 Create a test function by defining a new function with the ~ert-deftest~
 macro. The function name should follow the format
@@ -64,7 +64,7 @@ named ~test-gptai-example-function~.
   )
 #+end_src
 
-2. [@2] Writing assertions
+2) Writing assertions
 
 Within the test function, use ERT's assertion macros to check if your
 package's functions return the expected results. Some common assertion
@@ -84,7 +84,7 @@ output, you can use the ~should-equal~ macro:
                 "expected-output"))
 #+end_src
 
-3. [@3] Grouping tests
+3) Grouping tests
 
 You can group related tests using the ~:tags~ keyword followed by a list
 of symbols. This makes it easier to run a specific group of tests.
@@ -99,13 +99,13 @@ of symbols. This makes it easier to run a specific group of tests.
 To run only tests with a specific tag, use ~M-x ert~, then press =t= and
 type ~(member tag-name)~.
 
-4. [@4] Adding the test function to the test file
+4) Adding the test function to the test file
 
 Add the test function to the appropriate test file, such as
 ~gptai-test.el~. If the test belongs to a submodule, place it in the
 corresponding test file, like ~gptai-turbo-test.el~.
 
-5. [@5] Running the tests
+5) Running the tests
 
 Once you've added the new test, run the entire test suite using either
 the ERT Interactive Test Runner, ~M-x ert~, or batch mode,
