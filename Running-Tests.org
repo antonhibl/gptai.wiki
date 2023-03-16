@@ -27,10 +27,7 @@ There are two methods to run the test suite:
 :CUSTOM_ID: running-tests-in-batch-mode
 :END:
 
-1. In the scratch buffer or another buffer, evaluate the following code:
-
-~(ert-run-tests-batch-and-exit)~
-
+1. In the scratch buffer or another buffer, evaluate the following code: ~(ert-run-tests-batch-and-exit)~
 2. The tests will be executed in batch mode, and the test results
    will appear in the Messages buffer.
 3. If all tests pass, you will see the message "All tests passed."
