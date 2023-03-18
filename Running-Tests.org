@@ -9,7 +9,14 @@ avoid any interference from API rate-limiting, the tests employ a set of
 mock responses, ensuring accurate evaluation of the package's
 functionality.
 
-There are two methods to run the test suite:
+There are two methods to run the test suite, keep in mind this is intended 
+for developers who might want to extend the package for themselves. Tests 
+have been included in the tests directory when you clone the repo for 
+development purposes, but they are not installed during package-install as 
+they are intended solely for development and not for end users. Including 
+them would unnecessarily increase the package size.
+
+Now here are the two methods to run the test suite:
 
 ** Using the ERT Interactive Test Runner
 :PROPERTIES:
